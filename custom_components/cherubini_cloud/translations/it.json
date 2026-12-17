@@ -1,0 +1,61 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Account cloud Cherubini",
+        "description": "Accedi con l'account che usi nell'app BT Remote / Cherubini Meta. Il cloud consente una sola sessione per account: quando Home Assistant accede, l'app viene disconnessa (e viceversa). Consigliato un account dedicato.",
+        "data": {
+          "username": "Nome utente o email",
+          "password": "Password"
+        }
+      },
+      "motors": {
+        "title": "Scegli i motori",
+        "description": "Motori trovati nell'account: {found}. Se il tuo manca, scrivi il suo id (tipo CHD-XXXX-XXXX-XXXX, l'indirizzo MAC del motore). Se non viene trovato nulla, muovi il motore una volta dall'app.",
+        "data": {
+          "motors": "Motori trovati",
+          "manual_uid": "Id motore (facoltativo)",
+          "name": "Nome (solo se aggiungi un motore)",
+          "kind": "Tipo",
+          "pid": "Modello del motore"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Accedi di nuovo",
+        "description": "Il cloud Cherubini ha rifiutato le credenziali salvate. Inseriscile di nuovo.",
+        "data": {
+          "username": "Nome utente o email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Nome utente o password errati.",
+      "cannot_connect": "Impossibile raggiungere il cloud Cherubini.",
+      "no_motors": "Seleziona o scrivi almeno un motore."
+    },
+    "abort": {
+      "already_configured": "Questo account è già configurato.",
+      "reauth_successful": "Credenziali aggiornate."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Motori",
+        "description": "Motori configurati: {motors}. Per ognuno scegli se tenerlo, il tipo (tenda o tapparella) e il modello. Puoi anche aggiungere un motore tramite id.",
+        "data": {
+          "manual_uid": "Aggiungi motore per id (facoltativo)"
+        }
+      }
+    }
+  },
+  "selector": {
+    "kind": {
+      "options": {
+        "awning": "Tenda da sole",
+        "shutter": "Tapparella"
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Cherubini cloud account",
+        "description": "Sign in with the account you use in the BT Remote / Cherubini Meta app. The cloud allows one session per account: once Home Assistant is signed in, the app will be signed out (and the other way round). A dedicated account is recommended.",
+        "data": {
+          "username": "Username or email",
+          "password": "Password"
+        }
+      },
+      "motors": {
+        "title": "Choose the motors",
+        "description": "Motors found in your account: {found}. If yours is missing, type its id (it looks like CHD-XXXX-XXXX-XXXX, the motor MAC address). Move the motor once from the app if nothing is found.",
+        "data": {
+          "motors": "Motors found",
+          "manual_uid": "Motor id (optional)",
+          "name": "Name (only when adding one motor)",
+          "kind": "Type",
+          "pid": "Motor model"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "The Cherubini cloud rejected the stored credentials. Enter them again.",
+        "data": {
+          "username": "Username or email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong username or password.",
+      "cannot_connect": "Cannot reach the Cherubini cloud.",
+      "no_motors": "Select or type at least one motor."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "reauth_successful": "Credentials updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Motors",
+        "description": "Configured motors: {motors}. For each one choose whether to keep it, its type (awning or shutter) and model. You can also add a motor by id.",
+        "data": {
+          "manual_uid": "Add motor by id (optional)"
+        }
+      }
+    }
+  },
+  "selector": {
+    "kind": {
+      "options": {
+        "awning": "Awning",
+        "shutter": "Roller shutter"
+      }
+    }
+  }
+}
