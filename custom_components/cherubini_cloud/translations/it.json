@@ -3,9 +3,9 @@
     "step": {
       "user": {
         "title": "Account cloud Cherubini",
-        "description": "Accedi con l'account che usi nell'app BT Remote / Cherubini Meta. Il cloud consente una sola sessione per account: quando Home Assistant accede, l'app viene disconnessa (e viceversa). Consigliato un account dedicato.",
+        "description": "Accedi con l'account dell'app BT Remote / Cherubini Meta. Il nome utente non è la tua email: lo trovi nell'app in Profilo utente → Dati accesso → Username. Il cloud consente una sola sessione per account: quando Home Assistant accede, l'app viene disconnessa (e viceversa). Consigliato un account dedicato.",
         "data": {
-          "username": "Nome utente o email",
+          "username": "Nome utente",
           "password": "Password"
         }
       },
@@ -24,7 +24,7 @@
         "title": "Accedi di nuovo",
         "description": "Il cloud Cherubini ha rifiutato le credenziali salvate. Inseriscile di nuovo.",
         "data": {
-          "username": "Nome utente o email",
+          "username": "Nome utente",
           "password": "Password"
         }
       }

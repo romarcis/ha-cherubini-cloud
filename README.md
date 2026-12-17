@@ -45,7 +45,8 @@ Updates then show up in the Marketplace like for any other item.
 ## Setup
 
 1. Go to **Settings → Devices & services → Add integration** and search for **Cherubini Cloud**.
-2. Enter the username (or email) and password of your BT Remote / Meta account.
+2. Enter the **username** and password of your BT Remote / Meta account.
+   - The username is **not** your email address. In the app open **User profile** and look under **Access data → Username**. It looks like `vrt@admin1234`.
 3. Pick the motors to add.
    - Motors are found from the status the cloud has stored for your account. If the list is empty, move the motor once from the app (or with its remote) and try again.
    - You can also type the motor id by hand. It looks like `CHD-A1B2-C3D4-E5F6`, which is the motor MAC address (`A1:B2:C3:D4:E5:F6`) with a `CHD-` prefix. Your router's device list shows the MAC address; the manufacturer is usually listed as *Espressif*.

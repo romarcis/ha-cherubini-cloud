@@ -3,9 +3,9 @@
     "step": {
       "user": {
         "title": "Cherubini cloud account",
-        "description": "Sign in with the account you use in the BT Remote / Cherubini Meta app. The cloud allows one session per account: once Home Assistant is signed in, the app will be signed out (and the other way round). A dedicated account is recommended.",
+        "description": "Sign in with the BT Remote / Cherubini Meta account. The username is not your email: find it in the app under User profile → Access data → Username. The cloud allows one session per account: once Home Assistant is signed in, the app will be signed out (and the other way round). A dedicated account is recommended.",
         "data": {
-          "username": "Username or email",
+          "username": "Username",
           "password": "Password"
         }
       },
@@ -24,7 +24,7 @@
         "title": "Sign in again",
         "description": "The Cherubini cloud rejected the stored credentials. Enter them again.",
         "data": {
-          "username": "Username or email",
+          "username": "Username",
           "password": "Password"
         }
       }
