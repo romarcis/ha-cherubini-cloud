@@ -1,6 +1,6 @@
 # Cherubini Cloud for Home Assistant
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories)
+<img src="custom_components/cherubini_cloud/brand/icon.png" alt="" width="96" align="right">
 
 Control **Cherubini Wi-Fi motors** (awnings and roller shutters) from Home Assistant through the same cloud used by the **BT Remote** (BrianzaTende) and **Cherubini Meta** apps.
 
@@ -27,17 +27,19 @@ When the app takes the session back, the integration signs in again on its next 
 
 ## Installation
 
-### HACS (recommended)
+### Marketplace (recommended)
 
-1. In Home Assistant open **HACS**.
-2. Open the menu (⋮) in the top right corner and choose **Custom repositories**.
-3. Add `https://github.com/romarcis/ha-cherubini-cloud` with type **Integration**.
-4. Search for **Cherubini Cloud**, open it and click **Download**.
+1. In Home Assistant go to **Settings → Marketplace**.
+2. Click **Add from link** in the top right corner.
+3. Paste `https://github.com/romarcis/ha-cherubini-cloud` and click **Add**.
+4. Open **Cherubini Cloud** and install it.
 5. Restart Home Assistant.
+
+Updates then show up in the Marketplace like for any other item.
 
 ### Manual
 
-1. Copy the `custom_components/cherubini_cloud` folder of this repository into the `custom_components` folder of your Home Assistant configuration.
+1. Download the latest release and copy the `custom_components/cherubini_cloud` folder of this repository into the `custom_components` folder of your Home Assistant configuration.
 2. Restart Home Assistant.
 
 ## Setup
@@ -69,6 +71,7 @@ The covers are normal Home Assistant entities. You can expose them to Assist, Al
 
 - **The app keeps signing me out**: this is the one-session limit described above. Use a separate account for Home Assistant.
 - **Commands are accepted but the motor doesn't move**: check the motor model in **Configure**. Also check that the motor id matches the one shown in your router (MAC address).
+- **No icon on the integration card**: integration icons shipped with custom integrations need Home Assistant 2026.3 or newer.
 - **Debug logging**: add this to `configuration.yaml` and restart:
 
   ```yaml
