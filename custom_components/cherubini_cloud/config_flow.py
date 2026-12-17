@@ -56,7 +56,6 @@ def _pid_selector() -> SelectSelector:
         SelectSelectorConfig(
             options=[SelectOptionDict(value=k, label=v) for k, v in WIFI_PIDS.items()],
             mode=SelectSelectorMode.DROPDOWN,
-            custom_value=True,
         )
     )
 
